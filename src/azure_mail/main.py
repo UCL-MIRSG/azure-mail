@@ -2,7 +2,7 @@
 
 import atexit
 import concurrent.futures
-import datetime
+import datetime as dt
 import os
 import pathlib
 
@@ -247,11 +247,11 @@ def create_calendar_ics(  # noqa: PLR0913, PLR0917
 
     """
     date_time = dateutil.parser.parse(date)
-    time_start = date_time + datetime.timedelta(
+    time_start = date_time + dt.timedelta(
         hours=start_hour,
         minutes=start_hour,
     )
-    time_end = date_time + datetime.timedelta(
+    time_end = date_time + dt.timedelta(
         hours=start_hour + duration_hours,
         minutes=start_minute + duration_minutes,
     )
